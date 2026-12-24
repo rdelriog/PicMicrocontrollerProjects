@@ -1,6 +1,6 @@
 /*P1.1:Caminata 4 bits
-  Martín Ricardo Del Río Grageda 15300067
-  Lázaro Fabricio Torres Orozco 15300277
+  Martín Ricardo Del Río Grageda         
+  Lázaro Fabricio Torres Orozco         
   */
  #INCLUDE <16F886.H>
  #DEVICE ADC=8

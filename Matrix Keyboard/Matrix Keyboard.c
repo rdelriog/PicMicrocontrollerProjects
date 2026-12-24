@@ -2,8 +2,8 @@
   CETI COLOMOS                                        EN EL TECLADO MATRICIAL LAS NEGRAS SON FILAS Y SÍ VAN EN ORDEN
   TGO EN CONTROL AUTOMÁTICO E INSTRUMENTACIÓN         DEL PIC, EL BARRIDO VA A LAS FILAS DESPUÉS DE PASAR POR RESISTENCIAS DE 
   Práctica 1.3:Teclado matricial                      1 K.
-  Martín Ricardo Del Río Grageda 15300067             LO QUE LEE EL PIC VA ENTRE UNA RESISTENCIA Y TIERRA, EL OTRO EXTREMO DE LA 
-  Lázaro Fabricio Torres Orozco 15300277              RESISTENCIA VA A VOLTAJE.
+  Martín Ricardo Del Río Grageda                      LO QUE LEE EL PIC VA ENTRE UNA RESISTENCIA Y TIERRA, EL OTRO EXTREMO DE LA 
+  Lázaro Fabricio Torres Orozco                       RESISTENCIA VA A VOLTAJE.
   04/MARZO/2019
   */
  #INCLUDE <16F886.H>
@@ -32,10 +32,10 @@ LCD_GOTOXY(1,1);
        PRINTF(LCD_PUTC,"CETI            \nTgo Control     ");
        delay_ms(1000);
        LCD_GOTOXY(1,1);
-       PRINTF(LCD_PUTC,"LAZARO TORRES          \nREG.15300277     ");
+       PRINTF(LCD_PUTC,"LAZARO TORRES          \n                 ");
        delay_ms(1000);
        LCD_GOTOXY(1,1);
-       PRINTF(LCD_PUTC,"RICARDO DEL RIO      \nREG.15300067");
+       PRINTF(LCD_PUTC,"RICARDO DEL RIO      \n            ");
        delay_ms(1000);
        LCD_GOTOXY(1,1);
        PRINTF(LCD_PUTC,"PRACTICA 1.3      \nTECLADO MAT");

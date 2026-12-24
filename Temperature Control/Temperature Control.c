@@ -1,8 +1,8 @@
 /*CETI COLOMOS 
   TGO EN CONTROL AUTOMÁTICO E INSTRUMENTACIÓN
   Práctica 1.2:Control de temperatura
-  Martín Ricardo Del Río Grageda 15300067
-  Lázaro Fabricio Torres Orozco 15300277
+  Martín Ricardo Del Río Grageda         
+  Lázaro Fabricio Torres Orozco         
   26/FEBRERO/2019
   */
  #INCLUDE <16F886.H>                                              //Inicio del programa            
@@ -43,12 +43,12 @@ void main(void){                                                   //Inicio del 
        delay_ms(time);
        if(BIT_TEST(PORTC, 4)==1)break;
        LCD_GOTOXY(1,1);
-       PRINTF(LCD_PUTC,"LAZARO TORRES          \nREG.15300277     ");
+       PRINTF(LCD_PUTC,"LAZARO TORRES          \n                 ");
        if(BIT_TEST(PORTC, 4)==1)break;
        delay_ms(time);
        if(BIT_TEST(PORTC, 4)==1)break;
        LCD_GOTOXY(1,1);
-       PRINTF(LCD_PUTC,"RICARDO DEL RIO      \nREG.15300067");
+       PRINTF(LCD_PUTC,"RICARDO DEL RIO      \n            ");
        if(BIT_TEST(PORTC, 4)==1)break;
        delay_ms(time);
        if(BIT_TEST(PORTC, 4)==1)break;

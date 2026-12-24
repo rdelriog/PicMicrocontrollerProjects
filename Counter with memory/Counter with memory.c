@@ -1,8 +1,8 @@
 /*CETI COLOMOS                                        
 TGO EN CONTROL AUTOMÁTICO E INSTRUMENTACIÓN         
 Práctica 2.2: Contador con eeprom                      
-Martín Ricardo Del Río Grageda 15300067             
-Lázaro Fabricio Torres Orozco 15300277              
+Martín Ricardo Del Río Grageda                      
+Lázaro Fabricio Torres Orozco                       
 07/MARZO/2019*/
 
 #INCLUDE <16F886.H>                                            
@@ -47,10 +47,10 @@ VOID MAIN(VOID)
       PRINTF(LCD_PUTC,"CETI             \nTgo Control     ");
       delay_ms(500);
       LCD_GOTOXY(1,1);
-      PRINTF(LCD_PUTC,"LAZARO TORRES    \nREG 15300277    ");
+      PRINTF(LCD_PUTC,"LAZARO TORRES    \n                ");
       delay_ms(500);
       LCD_GOTOXY(1,1);
-      PRINTF(LCD_PUTC,"RICARDO DEL RIO  \nREG 15300067    ");
+      PRINTF(LCD_PUTC,"RICARDO DEL RIO  \n                ");
       delay_ms(500);
       LCD_GOTOXY(1,1);
       PRINTF(LCD_PUTC,"PRACTICA 2.2     \nCONTADOR EEPROM ");
